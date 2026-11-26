@@ -12,5 +12,4 @@
 Отдельные задачи можно удалить в приложении. Весь локальный список
 можно удалить через настройки Android, очистив данные приложения.
 
-Вопросы по политике можно задать в
-[разделе Issues](https://github.com/Dragsile/studytasks-privacy/issues).
+Вопросы по политике можно задать в [разделе Issues](https://github.com/Dragsile/studytasks-privacy/issues).
